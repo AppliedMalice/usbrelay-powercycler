@@ -1,0 +1,10 @@
+# USB-HID power relay (VID 0x5131 / PID 0x2007) — grant the 'dialout' group
+# write access to its hidraw node so usbrelay runs without sudo.
+#
+# Install:
+#   sudo cp udev/90-usb-relay.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules && sudo udevadm trigger --subsystem-match=hidraw
+#
+# You must be in the 'dialout' group: id -nG | grep dialout
+# (idVendor/idProduct below are the HEX digits of 0x5131 / 0x2007.)
+KERNEL=="hidraw*", ATTRS{idVendor}=="5131", ATTRS{idProduct}=="2007", MODE="0660", GROUP="dialout", TAG+="uaccess"

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usbrelay-powercycler"
+version = "0.1.0"
+description = "Control a USB-HID power relay (VID 0x5131/PID 0x2007) to power-cycle IoT/embedded targets — e.g. autonomous cold boots to catch a U-Boot autoboot countdown."
+readme = "README.md"
+requires-python = ">=3.7"
+keywords = ["usb", "relay", "hid", "hidraw", "power-cycle", "iot", "uboot", "pentest", "hardware"]
+# NOTE: no license chosen yet. Add a `license` field and a LICENSE file before
+# publishing publicly (see README "License" / the TODO in docs/).
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+    "Intended Audience :: Developers",
+]
+dependencies = []   # pure standard library
+
+[project.urls]
+Homepage = "https://github.com/AppliedMalice/usbrelay-powercycler"
+
+[project.scripts]
+usbrelay = "usbrelay.cli:main"
+
+[tool.setuptools]
+packages = ["usbrelay"]
