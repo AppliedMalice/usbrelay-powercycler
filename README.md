@@ -56,6 +56,17 @@ does the right thing for `--wiring nc` (default) or `--wiring no` (normally-open
 de-energizes and the target powers **back on**. The safe resting state is
 "target running".
 
+### Printed case
+
+The bare module has exposed contacts right next to its USB plug and shorts
+easily on a bench. A 3D-printable enclosure is in
+[`hardware/case/`](hardware/case/): two parts held by four M3 screws into
+heat-set inserts, with insulated access to the terminal screws. Print files,
+hardware list, print settings and assembly steps are in
+[`hardware/README.md`](hardware/README.md#3d-printed-case).
+
+![Printed case](hardware/case/case_v3_preview.png)
+
 ---
 
 ## Install
@@ -151,7 +162,8 @@ skill's `SKILL.md` drives the same `usbrelay` command documented here.
 usbrelay/                 Python package (CLI + importable API)
 udev/90-usb-relay.rules   non-root access rule
 skill/usb-power-relay/    Claude Code skill (SKILL.md + references/)
-hardware/                 wiring, BOM, 3D-printed case  (see hardware/README.md)
+hardware/                 module details, wiring notes  (see hardware/README.md)
+hardware/case/            3D-printed case: STLs + OpenSCAD source
 docs/                     extended narrative / design notes
 pyproject.toml            packaging; installs the `usbrelay` command
 ```

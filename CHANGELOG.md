@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- 3D-printed case for the relay module in `hardware/case/` (v3): tray and lid
+  STLs plus parametric OpenSCAD source. Four M3 screws into heat-set inserts,
+  tongue-and-groove alignment, insulated screwdriver access to the terminal
+  block.
+- `hardware/README.md`: module details, case hardware list, print settings
+  and assembly steps.
+
 ## [0.1.0] — 2026-12-02
 
 Initial standalone release, spun out of the `iot-pentest-mcp` project.
